@@ -14,15 +14,13 @@ SSOORRYY IT TAKES ME FORVEVR TO RESPODN TO GIMMICKSK IM SO BUSYY QwQ
   ![bleh](https://file.garden/ap-GrVKGYjQSf0RV/DAWG)${\textsf{\color{#342EA6}ㅤㅤ˖   ✦  › haii!! lazy / laz here !! :33 im a casual sticks n' prime sonic kinnie 𓂃}}$![bleh](https://file.garden/ap-GrVKGYjQSf0RV/WOAUH)
   ${\textsf{\color{#20649F} ◟ `` ˖ big sucker for sonadow n' rougamy,, ill die on this hill!! tails is my comf character ever <3 ,, ₊⊹}}$ ![bleh](https://file.garden/ap-GrVKGYjQSf0RV/Chaoo)
 
-⛧°. ⋆༺☾𖤓༻⋆. °⛧
+${\textsf{\color{#FFDD49} ⛧°. ⋆༺☾𖤓༻⋆. °⛧}}$
 
-pony town!!
+${\textsf{\color{#3AFBFF} almost always at the bottom of sonic area!!}}$
 
-${\textsf{\color{#439BFF} almost always at the bottom of sonic area!!}}$
+${\textsf{\color{#3AFF9F} dni lists r stupid,, i block freely !!}}$
 
-${\textsf{\color{#insert hex code} dni lists r stupid,, i block freely !!}}$
-
-${\textsf{\color{#insert hex code} w2i always!! offtab/afk a lots,, srry if it takes forever for me to see ur whispers!!}}$
+${\textsf{\color{#43FF3A} w2i always!! offtab/afk a lots,, srry if it takes forever for me to see ur whispers!!}}$
 
 ${\textsf{\color{#insert hex code}cuddle/hide/whisper/cover/boop/kiss freelys!! i LOAVVFF cuddlin in silence!!}}$
 
