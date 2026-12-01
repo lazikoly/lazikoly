@@ -32,3 +32,15 @@ ${\textsf{\color{#ffcf69} loveliest fam EVER!!}}$ [metalz](https://github.com/Eq
 
 ${\textsf{\color{#f9f680} rascals who make my life better when theyre around}}$ [suki](https://github.com/SukiiChu) [andy](https://github.com/FinnFxnn) [salem](https://github.com/salemsweetness) [majin](https://github.com/HEDGYMAJIN) [metal](https://github.com/Terrificorice) [sonkers](https://github.com/windlesstorm) [moxxo](https://github.com/Moiemon) [mira #2](https://github.com/lilkittn) [relic](https://github.com/jadeharleypaw) [john](https://github.com/Johnlock4ev)
 [chompersaur](https://github.com/chomperoni) [yatta](https://github.com/ilyYatta) [limneezy](https://github.com/Sour-Lim) [doranchito](https://github.com/DoritoBagzz) [starazzi](https://github.com/CosmeticStar) [baekho](https://github.com/MechanicalBurn) [mookie](https://github.com/M1XOSiY) [draco](https://github.com/Draco-Marco) [louie](https://github.com/DesolateMeadow) [rokia](https://github.com/rrokia13)
+
+<p align="center">
+  <a href="https://guns.lol/laziko">
+    <img src="https://file.garden/ap-GrVKGYjQSf0RV/gunslol" width="20%" alt="first" />
+  </a>
+  <a href="https://lazindowsxp.straw.page/">
+    <img src="https://file.garden/ap-GrVKGYjQSf0RV/strwpage" width="20%" alt="second" />
+  </a>
+  <a href="https://lazikoolaid.atabook.org">
+    <img src="https://file.garden/ap-GrVKGYjQSf0RV/atabook" width="20%" alt="third" />
+  </a>
+</p>
