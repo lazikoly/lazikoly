@@ -14,7 +14,7 @@ SSOORRYY IT TAKES ME FORVEVR TO RESPODN TO GIMMICKSK IM SO BUSYY QwQ
   ![bleh](https://file.garden/ap-GrVKGYjQSf0RV/DAWG)${\textsf{\color{#342EA6}ㅤㅤ˖   ✦  › haii!! lazy / laz here !! :33 im a casual sticks n' prime sonic kinnie 𓂃}}$![bleh](https://file.garden/ap-GrVKGYjQSf0RV/WOAUH)
   ${\textsf{\color{#20649F} ◟ `` ˖ big sucker for sonadow n' rougamy,, ill die on this hill!! tails is my comf character ever <3 ,, ₊⊹}}$ ![bleh](https://file.garden/ap-GrVKGYjQSf0RV/Chaoo)
 
-${\textsf{\color{#FFDD49} ⛧°. ⋆༺☾𖤓༻⋆. °⛧}}$
+![bleh](https://file.garden/ap-GrVKGYjQSf0RV/lightnin) ${\textsf{\color{#FFDD49} ⛧°. ⋆༺☾𖤓༻⋆. °⛧}}$ ![bleh](https://file.garden/ap-GrVKGYjQSf0RV/lightnin)
 
 ${\textsf{\color{#3AFBFF} almost always at the bottom of sonic area!!}}$
 
