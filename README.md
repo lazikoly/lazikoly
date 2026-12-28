@@ -7,7 +7,7 @@ BIIGIG FATTT WIPPPP
   <a href="https://lazindowsxp.straw.page/">
     <img src="https://file.garden/ap-GrVKGYjQSf0RV/strwpage" width="20%" alt="second" />
   </a>
-  <a href="https://lazikoolaid.atabook.org">
+  <a href="https://laziko.atabook.org">
     <img src="https://file.garden/ap-GrVKGYjQSf0RV/atabook" width="20%" alt="third" />
   </a>
 </p>
