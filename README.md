@@ -5,7 +5,7 @@ BIIGIG FATTT WIPPPP
     <img src="https://file.garden/ap-GrVKGYjQSf0RV/gunslol" width="20%" alt="first" />
   </a>
   <a href="https://lazindowsxp.straw.page/">
-    <img src="https://i.postimg.cc/LsrCbB2g/Untitled949-20261130194818.png" width="20%" alt="second" />
+    <img src="https://i.postimg.cc/vZWNn3j3/Untitled949-20261130194818.png" width="20%" alt="second" />
   </a>
   <a href="https://laziko.atabook.org">
     <img src="https://file.garden/ap-GrVKGYjQSf0RV/atabook" width="20%" alt="third" />
